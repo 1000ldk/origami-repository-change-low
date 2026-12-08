@@ -1,0 +1,7 @@
+event,sequence,steps,max_speed_sps,accel_sps2,logical_position
+start,1,1000,500,2000,0
+complete,1,1000,500,2000,1000
+start,2,-1000,500,2000,1000
+complete,2,-1000,500,2000,0
+start,3,200,300,1000,0
+complete,3,200,300,1000,200
